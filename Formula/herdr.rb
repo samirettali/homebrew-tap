@@ -6,8 +6,8 @@ class Herdr < Formula
   # A pinned revision is the only honest way to name a build.
   url "https://github.com/samirettali/herdr.git",
       branch:   "patched",
-      revision: "6dd67e599fef3142cf80f8a973fc61680274ac60"
-  version "0.9.0"
+      revision: "0cfcc139a079141ad3cc3c56d2146087d2890546"
+  version "0.9.1"
   license "Apache-2.0"
   head "https://github.com/samirettali/herdr.git", branch: "patched"
 
