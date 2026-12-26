@@ -1,6 +1,6 @@
 cask "sottovoce" do
-  version "0.4.1"
-  sha256 "f79fe10509192d5d00498a68c6b07bb11258145eab6a080f1765a74df34d06bd"
+  version "0.5.0"
+  sha256 "6ba71a61aedd900e025255db4587504fc1e025b1310183365176905794b6129b"
 
   url "https://github.com/samirettali/sottovoce/releases/download/v#{version}/Sottovoce-#{version}.dmg"
   name "Sottovoce"
