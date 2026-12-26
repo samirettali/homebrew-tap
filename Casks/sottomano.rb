@@ -1,6 +1,6 @@
 cask "sottomano" do
-  version "0.5.0"
-  sha256 "cc62b73826af59394461506e4af2bfcfdfed37cd73085b934f25caeefdbdcead"
+  version "0.5.1"
+  sha256 "f0b9bcd948b083e545b0acddb50735b284204f06c0903b7ba9ecaa9c51f8411b"
 
   url "https://github.com/samirettali/sottomano/releases/download/v#{version}/Sottomano-#{version}.dmg"
   name "Sottomano"
