@@ -20,14 +20,16 @@ cask "sottovoce" do
 
   app "Sottovoce.app"
 
-  # Only the preferences. The Parakeet models under
+  # The preferences and the saved dictations. The Parakeet models under
   # ~/Library/Application Support/FluidAudio are deliberately left alone: that
   # cache is shared with every other FluidAudio app (Hex, Spokenly, Voice Ink),
-  # so zapping it would delete ~470 MB belonging to something else. API keys
-  # live in the Keychain and casks have no primitive to remove them.
+  # so zapping it would delete ~620 MB belonging to something else. The API keys
+  # and the key of the dictations live in the Keychain and casks have no
+  # primitive to remove them.
   # Both bundle ids: 0.1.0 shipped as dev.samir.sottovoce before the switch to
   # the domain-backed com.samirettali.sottovoce.
   zap trash: [
+    "~/Library/Application Support/Sottovoce",
     "~/Library/Preferences/com.samirettali.sottovoce.plist",
     "~/Library/Preferences/dev.samir.sottovoce.plist",
   ]
